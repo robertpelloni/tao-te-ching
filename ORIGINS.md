@@ -88,3 +88,7 @@ without permission questions.
   its standing textual fork).
 - Unit policy: thematic clusters (recommended) vs all 81
   chapters individually.
+
+## 6. The grouping this book lives in — The classic and the Daozang
+
+The Tao Te Ching lives in two groupings: its own two parts (Tao / Te — with the Mawangdui order, Te first, as the standing fork), and the Daozang, the Taoist canon assembled around it, within which it is the root text. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
