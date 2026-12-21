@@ -32,8 +32,8 @@ generation follows bible4's rule. Fidelity firewall throughout:
 base-text quotations and §3 rewrites keep their disciplined
 form; intensification lives in framing and commentary only.
 
-## Rulings Robert owes (detail in ORIGINS.md §3 and §5)
+## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
 
-- Translation base — Legge (1891) recommended
-- Unit policy — thematic clusters recommended vs all 81 chapters
-- Guodian/Mawangdui variants logged per unit in §4 — recommended yes
+- Base: **Legge (1891)**
+- Units: **thematic clusters** of chapters
+- Variants: **Guodian/Mawangdui logged per unit in §4**
