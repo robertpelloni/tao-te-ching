@@ -1,39 +1,27 @@
-# tao-te-ching
+# tao-te-ching — The Holier Tao Te Ching (on completion)
 
-The Tao Te Ching carried through the bible2 → 2.5 → 3 → 4 generations (thematic-cluster units; aphoristic text), to be released on completion as *The Holier Tao Te Ching*.
+*Documentation rewritten Dec 29, 2026 — current status and
+scope. The full dossier is `ORIGINS.md`; its DECISIONS
+record governs.*
 
-**Tradition:** Taoism · **Status: STAGED, Dec 20, 2026** —
-origins + project definition only. Generation runs (the
-2 / 2.5 / 3 / 4 production) are **on hold** under Robert's
-Dec 20, 2026 direction until he lifts the hold for this program
-and the rulings below are landed.
+The Tao Te Ching carried through the bible2 method — reduced to the shared primitive registry, rewritten in plain language, disagreements and textual variants kept as data.
 
-## Contents
+## Status: STAGED — generation not begun
 
-- `ORIGINS.md` — the founding dossier: the book's origin,
-  original language(s) and earliest witnesses, public-domain
-  translation candidates of record, the base-text ruling
-  Robert owes, and how the book enters the process.
-- `BUILDER-PROMPT.md` — the canonical builder prompt (v3) with
-  this project's appendix.
-- `prompts.txt` — the canonical builder prompt v3, byte-identical
-  (13,446 B, SHA-256 33c2adec2c05d3bdb87b05061deee4af519aa06ceed6b3f7d92422ca3f9f2340).
+- **Base text (DECIDED Dec 20, 2026):** James Legge (1891). Thematic clusters as units; Guodian/Mawangdui variants stand in §4.
+- **Slot:** the short canons (second group, after the Quran) in the holy-books ladder order
+  (Quran → short canons → bible4 → bible5 → bible2.5 →
+  mid shelf → Homer → giants). Nothing generates until
+  the slot arrives.
+- On completion the work is released and published in
+  full (robertpelloni.com), never ahead of completion.
+  Its own 2.5 → 3 → 4 generations follow on the family
+  pattern (registered Dec 21, 2026).
+- Print editions are on HOLD until revenue/lift.
 
-## The process (when the hold lifts)
+See `ORIGINS.md` (sources, structure, groupings, the
+DECISIONS record) and `BUILDER-PROMPT.md` (the canonical
+builder prompt v3 with this project's appendix).
 
-The bible2 method, unchanged: one folder per unit, five sections
-per unit — (1) source range, (2) reduction to the primitive
-registry, (3) rewrite built only from the reduction,
-(4) disagreements / tensions kept as data, never harmonized,
-(5) new primitives proposed. The 2.5 generation adds the trivia
-layer (the argued-over passages) at the 1,000× register; the 3
-generation combines with the NNT apparatus at 10,000×; the 4
-generation follows bible4's rule. Fidelity firewall throughout:
-base-text quotations and §3 rewrites keep their disciplined
-form; intensification lives in framing and commentary only.
-
-## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
-
-- Base: **Legge (1891)**
-- Units: **thematic clusters** of chapters
-- Variants: **Guodian/Mawangdui logged per unit in §4**
+A work of United Beats Technology Company (United Beats
+LLC). By Robert Pelloni.
